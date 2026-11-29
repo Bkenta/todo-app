@@ -9,7 +9,7 @@
 </head>
 <body class="todo-page">
     <main class="todo-card">
-        <h1 class="todo-title">ToDoリスト</h1>
+        <h1 class="todo-title">ToDoリスト <span class="sub-text">Lalavel+Vanilla JS.ver</span></h1>
 
         <form class="todo-form" action="{{ route('tasks.store') }}" method="POST">
             @csrf
