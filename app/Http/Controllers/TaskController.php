@@ -45,4 +45,17 @@ class TaskController extends Controller
 
         return redirect()->route('tasks.index');
     }
+
+    public function update(Request $request, Task $task): RedirectResponse
+    {
+        $validated = $request->validate([
+            'title' => ['required', 'string', 'max:255'],
+        ]);
+
+        $task->update([
+            'title' => $validated['title'],
+        ]);
+
+        return redirect()->route('tasks.index');
+    }
 }
